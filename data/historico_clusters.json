@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "generado": "2026-11-29T04:32:30Z",
+    "generado": "2026-12-06T04:48:07Z",
     "fuente": "https://earthquake.usgs.gov/fdsnws/event/1/query",
     "rango_fechas": {
-      "desde": "2016-12-01",
-      "hasta": "2026-11-29"
+      "desde": "2016-12-08",
+      "hasta": "2026-12-06"
     },
     "clustering": {
       "algoritmo": "HDBSCAN",
@@ -12,66 +12,66 @@
       "min_samples": 8
     },
     "criterio_posible_replica": "cluster != -1 y menos de 1 hora(s) desde el evento anterior del mismo cluster",
-    "total_eventos": 8469,
+    "total_eventos": 8461,
     "total_clusters": 55
   },
   "clusters": [
     {
       "id": 39,
       "region": "continental",
-      "lat": -24.1478,
-      "lon": -67.0547,
-      "n": 1039,
+      "lat": -24.1479,
+      "lon": -67.0549,
+      "n": 1040,
       "mag_media": 4.36,
       "mag_max": 6.4,
       "fecha_ultimo_evento": "2026-11-28T02:25:05Z"
     },
     {
-      "id": 54,
-      "region": "continental",
-      "lat": -21.8942,
-      "lon": -68.5896,
-      "n": 356,
-      "mag_media": 4.37,
-      "mag_max": 6.2,
-      "fecha_ultimo_evento": "2026-11-22T21:47:32Z"
-    },
-    {
       "id": 53,
       "region": "continental",
-      "lat": -21.1857,
-      "lon": -68.7585,
-      "n": 285,
+      "lat": -21.8932,
+      "lon": -68.5905,
+      "n": 357,
+      "mag_media": 4.36,
+      "mag_max": 6.2,
+      "fecha_ultimo_evento": "2026-12-05T21:24:57Z"
+    },
+    {
+      "id": 54,
+      "region": "continental",
+      "lat": -21.1841,
+      "lon": -68.7595,
+      "n": 284,
       "mag_media": 4.3,
       "mag_max": 5.3,
-      "fecha_ultimo_evento": "2026-11-28T15:25:10Z"
+      "fecha_ultimo_evento": "2026-12-01T02:42:02Z"
     },
     {
       "id": 4,
       "region": "continental",
-      "lat": -36.8686,
-      "lon": -73.7579,
-      "n": 239,
-      "mag_media": 4.47,
+      "lat": -36.8605,
+      "lon": -73.7571,
+      "n": 240,
+      "mag_media": 4.46,
       "mag_max": 6.7,
       "fecha_ultimo_evento": "2026-10-28T17:38:43Z"
     },
     {
-      "id": 16,
+      "id": 15,
       "region": "continental",
-      "lat": -31.5651,
-      "lon": -69.0332,
-      "n": 239,
+      "lat": -31.5616,
+      "lon": -69.0276,
+      "n": 238,
       "mag_media": 4.45,
       "mag_max": 6.4,
-      "fecha_ultimo_evento": "2026-11-20T02:57:18Z"
+      "fecha_ultimo_evento": "2026-12-01T08:03:53Z"
     },
     {
       "id": 47,
       "region": "continental",
-      "lat": -17.7488,
-      "lon": -69.7061,
-      "n": 145,
+      "lat": -17.7491,
+      "lon": -69.7058,
+      "n": 144,
       "mag_media": 4.37,
       "mag_max": 6.3,
       "fecha_ultimo_evento": "2026-11-15T18:52:21Z"
@@ -79,9 +79,9 @@
     {
       "id": 38,
       "region": "continental",
-      "lat": -22.8129,
-      "lon": -66.3482,
-      "n": 144,
+      "lat": -22.8105,
+      "lon": -66.346,
+      "n": 143,
       "mag_media": 4.41,
       "mag_max": 6.0,
       "fecha_ultimo_evento": "2026-11-21T19:03:03Z"
@@ -89,9 +89,9 @@
     {
       "id": 51,
       "region": "continental",
-      "lat": -20.2564,
-      "lon": -69.0765,
-      "n": 137,
+      "lat": -20.2598,
+      "lon": -69.0752,
+      "n": 138,
       "mag_media": 4.35,
       "mag_max": 6.1,
       "fecha_ultimo_evento": "2026-09-05T07:28:24Z"
@@ -109,59 +109,59 @@
     {
       "id": 35,
       "region": "continental",
-      "lat": -33.1068,
-      "lon": -72.0805,
-      "n": 113,
+      "lat": -33.1081,
+      "lon": -72.0816,
+      "n": 114,
       "mag_media": 4.48,
       "mag_max": 6.9,
       "fecha_ultimo_evento": "2026-11-16T19:51:55Z"
     },
     {
-      "id": 31,
+      "id": 28,
       "region": "continental",
-      "lat": -21.4361,
-      "lon": -66.7664,
-      "n": 99,
-      "mag_media": 4.38,
-      "mag_max": 5.4,
-      "fecha_ultimo_evento": "2026-11-17T15:00:17Z"
-    },
-    {
-      "id": 41,
-      "region": "continental",
-      "lat": -30.7488,
-      "lon": -71.4551,
-      "n": 96,
-      "mag_media": 4.46,
-      "mag_max": 6.2,
-      "fecha_ultimo_evento": "2026-11-24T20:27:57Z"
-    },
-    {
-      "id": 29,
-      "region": "continental",
-      "lat": -27.9024,
-      "lon": -71.4245,
-      "n": 95,
+      "lat": -27.9103,
+      "lon": -71.4257,
+      "n": 97,
       "mag_media": 4.54,
       "mag_max": 6.8,
       "fecha_ultimo_evento": "2026-07-22T09:34:22Z"
     },
     {
+      "id": 41,
+      "region": "continental",
+      "lat": -30.7449,
+      "lon": -71.4545,
+      "n": 95,
+      "mag_media": 4.46,
+      "mag_max": 6.2,
+      "fecha_ultimo_evento": "2026-11-24T20:27:57Z"
+    },
+    {
+      "id": 32,
+      "region": "continental",
+      "lat": -21.4759,
+      "lon": -66.7653,
+      "n": 91,
+      "mag_media": 4.39,
+      "mag_max": 5.4,
+      "fecha_ultimo_evento": "2026-11-17T15:00:17Z"
+    },
+    {
       "id": 26,
       "region": "continental",
-      "lat": -30.0672,
-      "lon": -72.085,
-      "n": 92,
-      "mag_media": 4.5,
+      "lat": -30.0589,
+      "lon": -72.0868,
+      "n": 90,
+      "mag_media": 4.51,
       "mag_max": 6.4,
       "fecha_ultimo_evento": "2026-09-01T12:15:50Z"
     },
     {
       "id": 40,
       "region": "continental",
-      "lat": -23.3555,
-      "lon": -66.813,
-      "n": 91,
+      "lat": -23.3513,
+      "lon": -66.8087,
+      "n": 89,
       "mag_media": 4.34,
       "mag_max": 5.2,
       "fecha_ultimo_evento": "2026-11-15T04:23:47Z"
@@ -177,17 +177,17 @@
       "fecha_ultimo_evento": "2026-07-05T11:57:28Z"
     },
     {
-      "id": 15,
+      "id": 14,
       "region": "continental",
-      "lat": -33.3532,
-      "lon": -70.2746,
+      "lat": -33.3313,
+      "lon": -70.2697,
       "n": 78,
       "mag_media": 4.39,
       "mag_max": 5.7,
       "fecha_ultimo_evento": "2026-10-12T10:29:00Z"
     },
     {
-      "id": 22,
+      "id": 23,
       "region": "continental",
       "lat": -20.0168,
       "lon": -70.9409,
@@ -199,39 +199,39 @@
     {
       "id": 27,
       "region": "continental",
-      "lat": -33.936,
-      "lon": -72.3399,
-      "n": 78,
+      "lat": -33.9394,
+      "lon": -72.341,
+      "n": 77,
       "mag_media": 4.52,
       "mag_max": 5.6,
       "fecha_ultimo_evento": "2026-09-25T15:29:08Z"
     },
     {
-      "id": 30,
-      "region": "continental",
-      "lat": -28.6951,
-      "lon": -71.5026,
-      "n": 74,
-      "mag_media": 4.54,
-      "mag_max": 6.6,
-      "fecha_ultimo_evento": "2026-11-24T13:22:38Z"
-    },
-    {
       "id": 7,
       "region": "continental",
-      "lat": -27.929,
-      "lon": -66.7019,
-      "n": 73,
+      "lat": -27.9287,
+      "lon": -66.7073,
+      "n": 74,
       "mag_media": 4.46,
       "mag_max": 5.3,
       "fecha_ultimo_evento": "2026-07-26T17:29:13Z"
     },
     {
+      "id": 29,
+      "region": "continental",
+      "lat": -28.7065,
+      "lon": -71.5033,
+      "n": 72,
+      "mag_media": 4.55,
+      "mag_max": 6.6,
+      "fecha_ultimo_evento": "2026-11-24T13:22:38Z"
+    },
+    {
       "id": 1,
       "region": "continental",
-      "lat": -42.7152,
-      "lon": -74.2702,
-      "n": 69,
+      "lat": -42.6707,
+      "lon": -74.2671,
+      "n": 70,
       "mag_media": 4.43,
       "mag_max": 7.6,
       "fecha_ultimo_evento": "2026-11-11T19:21:15Z"
@@ -239,19 +239,19 @@
     {
       "id": 6,
       "region": "continental",
-      "lat": -28.3463,
-      "lon": -67.4242,
-      "n": 68,
+      "lat": -28.3528,
+      "lon": -67.4291,
+      "n": 67,
       "mag_media": 4.5,
       "mag_max": 5.9,
       "fecha_ultimo_evento": "2026-09-23T09:21:14Z"
     },
     {
-      "id": 32,
+      "id": 31,
       "region": "continental",
-      "lat": -31.7642,
-      "lon": -71.564,
-      "n": 66,
+      "lat": -31.7635,
+      "lon": -71.5675,
+      "n": 67,
       "mag_media": 4.44,
       "mag_max": 6.1,
       "fecha_ultimo_evento": "2026-10-09T10:38:10Z"
@@ -279,25 +279,25 @@
     {
       "id": 3,
       "region": "continental",
-      "lat": -38.9143,
-      "lon": -75.1177,
+      "lat": -38.9257,
+      "lon": -75.1129,
       "n": 60,
-      "mag_media": 4.46,
+      "mag_media": 4.45,
       "mag_max": 6.7,
-      "fecha_ultimo_evento": "2026-10-03T21:15:57Z"
+      "fecha_ultimo_evento": "2026-11-13T23:55:15Z"
     },
     {
       "id": 21,
       "region": "continental",
-      "lat": -21.1902,
-      "lon": -69.9495,
+      "lat": -21.2116,
+      "lon": -69.95,
       "n": 58,
       "mag_media": 4.31,
       "mag_max": 6.2,
-      "fecha_ultimo_evento": "2026-05-30T05:48:47Z"
+      "fecha_ultimo_evento": "2026-12-05T12:46:55Z"
     },
     {
-      "id": 20,
+      "id": 19,
       "region": "continental",
       "lat": -25.7165,
       "lon": -70.9752,
@@ -307,7 +307,7 @@
       "fecha_ultimo_evento": "2026-08-31T21:30:16Z"
     },
     {
-      "id": 28,
+      "id": 30,
       "region": "continental",
       "lat": -31.732,
       "lon": -72.1103,
@@ -317,51 +317,41 @@
       "fecha_ultimo_evento": "2026-11-20T14:16:15Z"
     },
     {
+      "id": 8,
+      "region": "continental",
+      "lat": -31.6591,
+      "lon": -67.2102,
+      "n": 50,
+      "mag_media": 4.45,
+      "mag_max": 6.0,
+      "fecha_ultimo_evento": "2026-11-29T00:27:25Z"
+    },
+    {
       "id": 25,
       "region": "continental",
-      "lat": -19.5405,
-      "lon": -70.1323,
-      "n": 50,
+      "lat": -19.5514,
+      "lon": -70.1358,
+      "n": 49,
       "mag_media": 4.44,
       "mag_max": 5.9,
       "fecha_ultimo_evento": "2026-11-08T11:58:32Z"
     },
     {
-      "id": 8,
-      "region": "continental",
-      "lat": -31.6619,
-      "lon": -67.2123,
-      "n": 49,
-      "mag_media": 4.45,
-      "mag_max": 6.0,
-      "fecha_ultimo_evento": "2026-06-05T06:54:48Z"
-    },
-    {
-      "id": 19,
-      "region": "continental",
-      "lat": -22.3519,
-      "lon": -70.3429,
-      "n": 49,
-      "mag_media": 4.32,
-      "mag_max": 6.1,
-      "fecha_ultimo_evento": "2026-08-30T05:19:50Z"
-    },
-    {
       "id": 11,
       "region": "continental",
-      "lat": -35.3223,
-      "lon": -71.248,
-      "n": 48,
-      "mag_media": 4.37,
+      "lat": -35.321,
+      "lon": -71.2399,
+      "n": 47,
+      "mag_media": 4.38,
       "mag_max": 5.0,
       "fecha_ultimo_evento": "2026-09-07T22:25:36Z"
     },
     {
-      "id": 14,
+      "id": 16,
       "region": "continental",
-      "lat": -19.1202,
-      "lon": -67.0814,
-      "n": 46,
+      "lat": -19.1108,
+      "lon": -67.0845,
+      "n": 45,
       "mag_media": 4.38,
       "mag_max": 5.7,
       "fecha_ultimo_evento": "2026-08-17T21:06:14Z"
@@ -379,8 +369,8 @@
     {
       "id": 34,
       "region": "continental",
-      "lat": -29.5347,
-      "lon": -71.3425,
+      "lat": -29.522,
+      "lon": -71.3387,
       "n": 42,
       "mag_media": 4.47,
       "mag_max": 5.8,
@@ -389,12 +379,22 @@
     {
       "id": 36,
       "region": "continental",
-      "lat": -32.1463,
-      "lon": -71.8643,
-      "n": 42,
-      "mag_media": 4.31,
+      "lat": -32.1447,
+      "lon": -71.859,
+      "n": 40,
+      "mag_media": 4.3,
       "mag_max": 5.2,
       "fecha_ultimo_evento": "2026-06-08T06:13:52Z"
+    },
+    {
+      "id": 20,
+      "region": "continental",
+      "lat": -22.3457,
+      "lon": -70.3394,
+      "n": 39,
+      "mag_media": 4.35,
+      "mag_max": 6.1,
+      "fecha_ultimo_evento": "2026-08-30T05:19:50Z"
     },
     {
       "id": 17,
@@ -419,22 +419,12 @@
     {
       "id": 5,
       "region": "continental",
-      "lat": -34.6156,
-      "lon": -73.73,
-      "n": 35,
-      "mag_media": 4.49,
+      "lat": -34.6062,
+      "lon": -73.7345,
+      "n": 34,
+      "mag_media": 4.51,
       "mag_max": 5.5,
       "fecha_ultimo_evento": "2026-07-19T14:25:06Z"
-    },
-    {
-      "id": 49,
-      "region": "continental",
-      "lat": -19.2165,
-      "lon": -69.3946,
-      "n": 34,
-      "mag_media": 4.43,
-      "mag_max": 5.5,
-      "fecha_ultimo_evento": "2026-11-03T01:41:26Z"
     },
     {
       "id": 45,
@@ -445,6 +435,16 @@
       "mag_media": 4.42,
       "mag_max": 5.4,
       "fecha_ultimo_evento": "2025-07-26T18:38:34Z"
+    },
+    {
+      "id": 49,
+      "region": "continental",
+      "lat": -19.2065,
+      "lon": -69.3958,
+      "n": 33,
+      "mag_media": 4.43,
+      "mag_max": 5.5,
+      "fecha_ultimo_evento": "2026-11-03T01:41:26Z"
     },
     {
       "id": 9,
@@ -469,22 +469,12 @@
     {
       "id": 42,
       "region": "continental",
-      "lat": -30.0693,
-      "lon": -71.3555,
-      "n": 28,
-      "mag_media": 4.47,
-      "mag_max": 6.7,
-      "fecha_ultimo_evento": "2026-10-26T20:20:25Z"
-    },
-    {
-      "id": 50,
-      "region": "continental",
-      "lat": -19.6468,
-      "lon": -69.2862,
+      "lat": -30.0705,
+      "lon": -71.3522,
       "n": 28,
       "mag_media": 4.46,
-      "mag_max": 6.2,
-      "fecha_ultimo_evento": "2026-11-11T20:45:04Z"
+      "mag_max": 6.7,
+      "fecha_ultimo_evento": "2025-03-20T04:35:26Z"
     },
     {
       "id": 12,
@@ -497,6 +487,16 @@
       "fecha_ultimo_evento": "2026-08-21T22:26:03Z"
     },
     {
+      "id": 50,
+      "region": "continental",
+      "lat": -19.6409,
+      "lon": -69.2785,
+      "n": 26,
+      "mag_media": 4.48,
+      "mag_max": 6.2,
+      "fecha_ultimo_evento": "2026-11-11T20:45:04Z"
+    },
+    {
       "id": 0,
       "region": "continental",
       "lat": -51.6049,
@@ -505,26 +505,6 @@
       "mag_media": 4.45,
       "mag_max": 5.4,
       "fecha_ultimo_evento": "2026-04-15T02:38:27Z"
-    },
-    {
-      "id": 23,
-      "region": "continental",
-      "lat": -27.1204,
-      "lon": -71.193,
-      "n": 24,
-      "mag_media": 4.42,
-      "mag_max": 5.5,
-      "fecha_ultimo_evento": "2026-05-04T08:22:01Z"
-    },
-    {
-      "id": 2,
-      "region": "continental",
-      "lat": -17.6323,
-      "lon": -72.756,
-      "n": 23,
-      "mag_media": 4.46,
-      "mag_max": 5.5,
-      "fecha_ultimo_evento": "2026-10-17T04:28:17Z"
     },
     {
       "id": 24,
@@ -547,11 +527,21 @@
       "fecha_ultimo_evento": "2025-09-02T20:21:21Z"
     },
     {
+      "id": 2,
+      "region": "continental",
+      "lat": -17.6493,
+      "lon": -72.7923,
+      "n": 22,
+      "mag_media": 4.47,
+      "mag_max": 5.5,
+      "fecha_ultimo_evento": "2026-10-17T04:28:17Z"
+    },
+    {
       "id": 48,
       "region": "continental",
-      "lat": -22.9532,
-      "lon": -68.8875,
-      "n": 22,
+      "lat": -22.9622,
+      "lon": -68.891,
+      "n": 21,
       "mag_media": 4.39,
       "mag_max": 5.1,
       "fecha_ultimo_evento": "2026-11-21T16:04:39Z"
@@ -565,6 +555,16 @@
       "mag_media": 4.46,
       "mag_max": 5.2,
       "fecha_ultimo_evento": "2025-11-30T07:53:41Z"
+    },
+    {
+      "id": 22,
+      "region": "continental",
+      "lat": -27.181,
+      "lon": -71.176,
+      "n": 20,
+      "mag_media": 4.35,
+      "mag_max": 5.5,
+      "fecha_ultimo_evento": "2025-07-27T06:21:21Z"
     }
   ]
 }
